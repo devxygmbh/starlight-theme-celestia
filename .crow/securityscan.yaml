@@ -6,7 +6,7 @@
 # Required setup:
 #   cron job named "securityscan" (@daily) in the repository's Crow settings
 #   org secret codefloe_issue_rw_token_devxy_bot  Forgejo token with write access to issues
-#   org secret ntfy_token  token of the publish-only cve-scan user on ntfy.devxy.io
+#   org secret cve_ntfy_token  token of the publish-only cve-scan user on ntfy.devxy.io
 when:
   - event: cron
     cron: securityscan
@@ -26,7 +26,7 @@ steps:
       ISSUE_TOKEN:
         from_secret: codefloe_issue_rw_token_devxy_bot
       NTFY_TOKEN:
-        from_secret: ntfy_token
+        from_secret: cve_ntfy_token
     commands:
       - apk add -q --no-cache curl jq
       - sh scripts/securityscan.sh
