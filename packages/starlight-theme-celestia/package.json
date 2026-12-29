@@ -27,8 +27,8 @@
     "test": "bun test"
   },
   "dependencies": {
-    "@aria-ui/core": "^0.2.1",
-    "@aria-ui/utils": "^0.1.8",
+    "@aria-ui/core": "^0.3.0",
+    "@aria-ui/utils": "^0.2.0",
     "@astrojs/markdown-remark": "^7.4.0",
     "@fontsource/inter": "^5.3.2",
     "@pagefind/default-ui": "^1.6.0",
