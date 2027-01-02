@@ -30,7 +30,7 @@
     "@aria-ui/core": "^0.3.0",
     "@aria-ui/utils": "^0.2.0",
     "@astrojs/markdown-remark": "^7.4.0",
-    "@fontsource/inter": "^5.3.2",
+    "@fontsource/inter": "^6.0.2",
     "@pagefind/default-ui": "^1.6.0",
     "@shikijs/transformers": "^4.8.2",
     "@shikijs/twoslash": "^4.8.2",
